@@ -6,8 +6,8 @@
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Anfioo/codeg/releases/download/wh.02.0.47.0/whcodeg_0.47.0-wh02_x64-setup.exe",
-            "hash": "f19436936e3428a7a5c3b9b3260f97242ba86e5f79125b87adf97039dc84d93a"
+            "url": "https://github.com/Anfioo/codeg/releases/download/wh.01.0.49.0/whcodeg_0.49.0-wh01_x64-setup.exe",
+            "hash": "66725ea0814aa33c755a47b9c432f2ee1f7802d8b712cda6b2612613f430598c"
         }
     },
     "installer": {
