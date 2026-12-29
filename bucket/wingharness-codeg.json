@@ -1,13 +1,13 @@
 {
     "##": "Codeg is a plain app here, not a WingHarness plugin: its release ships no plugin.json, and with the wingharness- prefix the app would look for that file and refuse the install.",
-    "version": "0.59.0-wh01",
+    "version": "0.60.0-wh01",
     "description": "Collaborative multi-agent AI coding workspace that aggregates sessions from Claude Code, Codex, OpenCode and other agents.",
     "homepage": "https://github.com/Anfioo/codeg",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Anfioo/codeg/releases/download/wh.01.0.59.0/whcodeg_0.59.0-wh01_x64-setup.exe",
-            "hash": "599ba1e06b50a95e6f7f882d883a63d35ed1eeeadb2a8998aba5fc04f72fcf40"
+            "url": "https://github.com/Anfioo/codeg/releases/download/wh.01.0.60.0/whcodeg_0.60.0-wh01_x64-setup.exe",
+            "hash": "6f8bce06439f3661de79f9ba4a4cc72b41319a8525daa169705598490cb7985f"
         }
     },
     "installer": {
