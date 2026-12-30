@@ -37,6 +37,14 @@
     ],
     "checkver": {
         "url": "https://github.com/Anfioo/codeg/releases/latest/download/latest.json",
-        "jsonpath": "$.version"
+        "jsonpath": "$.version",
+        "regex": "^((?<base>\\d+\\.\\d+\\.\\d+)-wh(?<revision>\\d+))$"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Anfioo/codeg/releases/download/wh.$matchRevision.$matchBase/whcodeg_$version_x64-setup.exe"
+            }
+        }
     }
 }
