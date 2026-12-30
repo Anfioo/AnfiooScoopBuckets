@@ -8,3 +8,4 @@ checkver-*.html
 /.build/
 /dist/
 /.idea
+/.openidea
