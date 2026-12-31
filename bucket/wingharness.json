@@ -1,12 +1,12 @@
 {
-    "version": "0.0.65",
+    "version": "0.0.66",
     "description": "Windows desktop toolbox with a Scoop app launcher, terminal, file previews and archive management.",
     "homepage": "https://wingharness.anfioo.com",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Anfioo/WingHarness/releases/download/v0.0.65/WingHarness_0.0.65_x64-setup.exe",
-            "hash": "d3a274772d2a98856ae62148d597675291c5bd5d35a0e17a7505b66c616743b4"
+            "url": "https://github.com/Anfioo/WingHarness/releases/download/v0.0.66/WingHarness_0.0.66_x64-setup.exe",
+            "hash": "f1290e9d7a7a3d03413c61942430848fa06ccff8bccfe5b027f3f0acb8644db0"
         }
     },
     "installer": {
